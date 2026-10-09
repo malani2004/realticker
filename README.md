@@ -1,6 +1,5 @@
 RealTicker – AI-Powered Stock Insights Platform
 
-> Hackathon Technical Assessment | Sorim.Ai
 
 A full-stack web application that displays Top 10 stocks, charts 6-month historical price data, and generates AI-powered investment insights using a HuggingFace LLM.
 
